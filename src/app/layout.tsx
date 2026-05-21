@@ -1,8 +1,6 @@
 import type { Metadata } from 'next'
 import { Playfair_Display, Inter } from 'next/font/google'
 import './globals.css'
-import Header from '@/components/Header'
-import Footer from '@/components/Footer'
 
 const playfairDisplay = Playfair_Display({
   subsets: ['latin'],
@@ -17,31 +15,23 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://theaustinindex.com'),
+  metadataBase: new URL('https://deploydai.com'),
   title: {
-    default: 'The Austin Index — Every Neighborhood. Every Hidden Gem.',
-    template: '%s | The Austin Index',
+    default: 'Deployd — AI Automation for Local Service Businesses',
+    template: '%s | Deployd',
   },
   description:
-    'Austin\'s most complete local business directory. Discover restaurants, coffee shops, bars, boutiques, and services across Hyde Park, East Austin, South Congress, and every neighborhood in between.',
+    'Custom AI automation for local service businesses. 24/7 call answering, automated review management, and done-for-you social media. No contracts. Live in 48 hours.',
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://theaustinindex.com',
-    siteName: 'The Austin Index',
-    images: [
-      {
-        url: 'https://picsum.photos/seed/austin-index-og/1200/630',
-        width: 1200,
-        height: 630,
-        alt: 'The Austin Index',
-      },
-    ],
+    url: 'https://deploydai.com',
+    siteName: 'Deployd',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'The Austin Index',
-    description: 'Every neighborhood. Every hidden gem. Since 2019.',
+    title: 'Deployd — AI Automation for Local Service Businesses',
+    description: 'Custom AI built for your industry. Running 24/7. One subscription.',
   },
   robots: {
     index: true,
@@ -59,10 +49,8 @@ export default function RootLayout({
       lang="en"
       className={`${playfairDisplay.variable} ${inter.variable} h-full`}
     >
-      <body className="min-h-full flex flex-col bg-cream text-offblack antialiased">
-        <Header />
-        <main className="flex-1">{children}</main>
-        <Footer />
+      <body className="min-h-full flex flex-col bg-white text-offblack antialiased">
+        {children}
       </body>
     </html>
   )

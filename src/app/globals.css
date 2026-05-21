@@ -27,6 +27,12 @@
   --color-amber-warm: #D97706;
   --color-star: #F59E0B;
 
+  /* Deployd brand */
+  --color-deployd: #c4520a;
+  --color-deployd-dark: #a34309;
+  --color-deployd-light: #e8611a;
+  --color-deployd-muted: #fef3ec;
+
   /* Typography */
   --font-playfair: var(--font-playfair-display);
   --font-inter: var(--font-inter-var);
